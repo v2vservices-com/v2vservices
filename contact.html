@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | V2V Services | VMware Migration Assessment DFW</title>
+  <meta name="description" content="Contact V2V Services for a free VMware to Hyper-V migration assessment. Serving Dallas-Fort Worth and North Texas SMBs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-v2v">V2V</span><span class="logo-services">SERVICES</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="why-hyperv.html">Why Hyper-V</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active nav-cta">Get a Quote</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="why-hyperv.html">Why Hyper-V</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Get a Quote</a>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">Get Started</div>
+      <h1>Request a Free Assessment</h1>
+      <p>Tell us about your VMware environment. We'll come back with an honest picture of what your migration would involve.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container contact-grid">
+
+      <div class="contact-info">
+        <h2>No Commitment. Just Answers.</h2>
+        <p>The free migration assessment is exactly what it sounds like — we look at your environment and tell you honestly what a migration would cost, how long it would take, and what the risks are. No upselling, no pressure.</p>
+
+        <div class="contact-item">
+          <div class="ci-icon">✉</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:bdavid01@v2vservices.com">bdavid01@v2vservices.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+16822334212">(682) 233-4212</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <div>
+            <h4>Location</h4>
+            <p>Dallas-Fort Worth, TX<br>Serving the North Texas Region</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon">🕐</div>
+          <div>
+            <h4>Response Time</h4>
+            <p>All inquiries answered within one business day.</p>
+          </div>
+        </div>
+
+        <div class="contact-callout">
+          <h4>What to include in your message</h4>
+          <ul>
+            <li>Number of VMs in your environment</li>
+            <li>Current VMware version (vSphere 6.x, 7.x, 8.x)</li>
+            <li>Rough sense of your timeline</li>
+            <li>Any specific concerns or constraints</li>
+          </ul>
+          <p>The more context you give us, the more useful our response will be.</p>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Migration Assessment Request</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" placeholder="Acme Corp">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@yourcompany.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(214) 555-0100">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="vmcount">Number of VMs</label>
+              <select id="vmcount" name="vmcount">
+                <option value="">Select range</option>
+                <option value="1-10">1–10 VMs</option>
+                <option value="11-25">11–25 VMs</option>
+                <option value="26-50">26–50 VMs</option>
+                <option value="51-100">51–100 VMs</option>
+                <option value="100+">100+ VMs</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="vsphere">VMware Version</label>
+              <select id="vsphere" name="vsphere">
+                <option value="">Select version</option>
+                <option value="6x">vSphere 6.x</option>
+                <option value="7x">vSphere 7.x</option>
+                <option value="8x">vSphere 8.x</option>
+                <option value="unsure">Not sure</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="timeline">Desired Timeline</label>
+            <select id="timeline" name="timeline">
+              <option value="">Select timeline</option>
+              <option value="asap">As soon as possible</option>
+              <option value="1-3mo">Within 1–3 months</option>
+              <option value="3-6mo">Within 3–6 months</option>
+              <option value="6mo+">6+ months / planning phase</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your environment</label>
+            <textarea id="message" name="message" rows="4" placeholder="Current setup, any concerns, specific workloads you're worried about..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary-lg full-width">Request Free Assessment</button>
+          <p class="form-note">We respond to all inquiries within one business day.</p>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <div class="success-icon">✓</div>
+          <h3>Assessment Request Received</h3>
+          <p>Thanks for reaching out. We'll review your environment details and be in touch within one business day.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-v2v">V2V</span><span class="logo-services">SERVICES</span>
+        <p>VMware to Hyper-V Migration Specialists<br>Dallas-Fort Worth, TX</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="why-hyperv.html">Why Hyper-V</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Get a Quote</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>bdavid01@v2vservices.com</p>
+        <p>(682) 233-4212</p>
+        <p>Dallas-Fort Worth, TX</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 V2V Services. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
